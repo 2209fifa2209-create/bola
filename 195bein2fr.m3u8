@@ -5,4 +5,4 @@
 #EXTVLCOPT:network-caching=10000
 #EXTVLCOPT:http-reconnect=true
 #EXT-X-STREAM-INF:BANDWIDTH=5300000,AVERAGE-BANDWIDTH=5191434,RESOLUTION=1020x720,FRAME-RATE=40.000,CODECS="avc1.77.30,mp4a.40.5",AUDIO="audio_0"
-http://195.128.27.141:80/play/live.php?mac=00:1A:79:24:1B:18&stream=149773&extension=m3u8
+https://playidtv-m3u.ai.studio/api/proxy?url=https%3A%2F%2Fdoodii-1.akamomo558.top%2Fxstream%2Fmax03%2Fplaylist.m3u8%3FwmsAuthSign%3Dc2VydmVyX3RpbWU9MTIvMzAvMjAyNiA3OjM2OjMwIFBNJmhhc2hfdmFsdWU9czZsa1RSSm1yUG8yQzFDci9FWFFtUT09JnZhbGlkbWludXRlcz0zNjAmaWQ9MQ%253D%253D&referer=https%3A%2F%2Fdoodii.me%2F
